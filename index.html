@@ -235,6 +235,8 @@
     }
 
     .lunch-main {
+      display: grid;
+      grid-template-columns: 360px 1fr;
       overflow: hidden;
       border: 1px solid var(--line);
       border-radius: 8px;
@@ -244,7 +246,8 @@
 
     .lunch-main img {
       width: 100%;
-      aspect-ratio: 16 / 10;
+      height: 100%;
+      min-height: 240px;
       object-fit: cover;
     }
 
@@ -747,6 +750,16 @@
 
       .route-row {
         grid-template-columns: 72px 1fr;
+      }
+
+      .lunch-main {
+        grid-template-columns: 1fr;
+      }
+
+      .lunch-main img {
+        aspect-ratio: 16 / 9;
+        height: auto;
+        min-height: 0;
       }
 
     }

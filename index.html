@@ -1,0 +1,1094 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>品プリランチと大井競馬場 | いとこ会</title>
+  <meta name="description" content="2026年8月17日(月)の品川プリンスホテルランチから大井競馬場へ行く、いとこ会の予定ページ。">
+  <meta name="theme-color" content="#14372f">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18211f;
+      --muted: #596762;
+      --line: #d7ded9;
+      --paper: #fbfcf8;
+      --surface: #ffffff;
+      --green: #14372f;
+      --green-2: #1f6b58;
+      --sky: #d8ecf1;
+      --coral: #e55d45;
+      --gold: #f3b33d;
+      --plum: #65416d;
+      --shadow: 0 18px 44px rgba(23, 33, 31, .16);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Yu Gothic UI", sans-serif;
+      line-height: 1.65;
+      letter-spacing: 0;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    p, h1, h2, h3 {
+      margin: 0;
+      letter-spacing: 0;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 72vh;
+      display: flex;
+      align-items: end;
+      overflow: hidden;
+      color: #fff;
+      background:
+        linear-gradient(180deg, rgba(20, 55, 47, .18), rgba(20, 55, 47, .88)),
+        url("https://www.princehotels.co.jp/shinagawa/images/top_230310main02_640x980.jpg") center / cover;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 22%;
+      background: linear-gradient(180deg, transparent, var(--paper));
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 72px 0 78px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 18px;
+      padding: 10px 14px;
+      border: 1px solid rgba(255, 255, 255, .36);
+      border-radius: 999px;
+      background: rgba(20, 55, 47, .42);
+      font-size: 20px;
+      font-weight: 800;
+      backdrop-filter: blur(10px);
+    }
+
+    .eyebrow span {
+      width: 8px;
+      height: 8px;
+      border-radius: 99px;
+      background: var(--gold);
+      box-shadow: 0 0 0 5px rgba(243, 179, 61, .18);
+    }
+
+    h1 {
+      max-width: 820px;
+      font-size: 72px;
+      line-height: 1.02;
+      font-weight: 900;
+      text-wrap: balance;
+    }
+
+    .lead {
+      max-width: 690px;
+      margin-top: 18px;
+      color: rgba(255, 255, 255, .9);
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 15px;
+      border: 1px solid rgba(255, 255, 255, .34);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--green);
+      font-weight: 900;
+      line-height: 1.2;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, .14);
+    }
+
+    .button.secondary {
+      background: rgba(255, 255, 255, .12);
+      color: #fff;
+      backdrop-filter: blur(10px);
+    }
+
+    .section {
+      padding: 58px 0;
+    }
+
+    .section.alt {
+      background: #eef6f4;
+    }
+
+    .wrap {
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+
+    .section-kicker {
+      color: var(--coral);
+      font-size: 12px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin-top: 3px;
+      font-size: 38px;
+      line-height: 1.15;
+      font-weight: 900;
+      text-wrap: balance;
+    }
+
+    .section-note {
+      max-width: 360px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .plan-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .plan-card {
+      min-height: 196px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: 0 8px 24px rgba(23, 33, 31, .07);
+    }
+
+    .time {
+      display: inline-flex;
+      margin-bottom: 12px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--sky);
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 900;
+    }
+
+    .plan-card h3 {
+      margin-bottom: 8px;
+      font-size: 20px;
+      line-height: 1.25;
+    }
+
+    .plan-card p {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .lunch-layout {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .lunch-main {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: var(--shadow);
+    }
+
+    .lunch-main img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+
+    .lunch-main-body {
+      padding: 18px;
+    }
+
+    .lunch-main-body h3 {
+      margin-bottom: 8px;
+      font-size: 26px;
+      line-height: 1.2;
+    }
+
+    .lunch-main-body p {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .lunch-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .lunch-meta span {
+      padding: 6px 9px;
+      border-radius: 999px;
+      background: #eef6f4;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .lunch-cards {
+      display: grid;
+      gap: 12px;
+    }
+
+    .lunch-card {
+      display: grid;
+      grid-template-columns: 128px 1fr;
+      gap: 12px;
+      min-height: 126px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(23, 33, 31, .07);
+    }
+
+    .lunch-card img {
+      width: 100%;
+      height: 100%;
+      min-height: 102px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .lunch-card h3 {
+      margin-bottom: 4px;
+      font-size: 18px;
+      line-height: 1.25;
+    }
+
+    .lunch-card p {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .lunch-card strong {
+      display: block;
+      margin-top: 8px;
+      color: var(--green);
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    .route-band {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .route-copy {
+      padding: 8px 0;
+    }
+
+    .route-copy p {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .route-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .route-row {
+      display: grid;
+      grid-template-columns: 86px 1fr;
+      gap: 12px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .route-row strong {
+      color: var(--green-2);
+      font-size: 14px;
+    }
+
+    .route-row span {
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .photo-frame {
+      overflow: hidden;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      background: #dfe7e4;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+
+    .photo-caption {
+      padding: 10px 12px;
+      background: #fff;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .race-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .race-card {
+      min-height: 260px;
+      padding: 18px;
+      border-radius: 8px;
+      background: #fff;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 24px rgba(23, 33, 31, .07);
+    }
+
+    .race-card.dark {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: end;
+      min-height: 360px;
+      color: #fff;
+      background:
+        linear-gradient(180deg, rgba(24, 33, 31, .04), rgba(24, 33, 31, .84)),
+        url("https://www.tokyocitykeiba.com/news/wp-content/uploads/sites/2/2025/02/0768.jpg") center / cover;
+    }
+
+    .race-card h3 {
+      font-size: 24px;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .race-card p {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .race-card.dark p {
+      color: rgba(255, 255, 255, .86);
+    }
+
+    .race-steps {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .race-step {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 10px;
+      align-items: start;
+      padding: 10px;
+      border-radius: 8px;
+      background: #f4f8f6;
+    }
+
+    .race-step strong {
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--green);
+      color: #fff;
+      font-size: 13px;
+    }
+
+    .race-step span {
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .race-step small {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .ticket {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      align-items: center;
+      margin-top: 16px;
+      padding: 14px;
+      border: 1px dashed rgba(20, 55, 47, .34);
+      border-radius: 8px;
+      background: #fffaf0;
+    }
+
+    .ticket strong {
+      display: block;
+      color: var(--green);
+      font-size: 18px;
+      line-height: 1.25;
+    }
+
+    .ticket span {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .ticket b {
+      color: var(--coral);
+      font-size: 24px;
+      line-height: 1;
+    }
+
+    .gourmet-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .gourmet-card {
+      min-height: 230px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(23, 33, 31, .07);
+    }
+
+    .gourmet-tag {
+      display: inline-flex;
+      margin-bottom: 12px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: #fff1df;
+      color: #8c421f;
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .gourmet-card h3 {
+      margin-bottom: 8px;
+      font-size: 21px;
+      line-height: 1.25;
+    }
+
+    .gourmet-card p {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .gourmet-card strong {
+      display: block;
+      margin-top: 12px;
+      color: var(--green);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .choice-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .choice {
+      display: flex;
+      flex-direction: column;
+      min-height: 210px;
+      padding: 18px;
+      border-radius: 8px;
+      color: #fff;
+    }
+
+    .choice h3 {
+      margin-bottom: 8px;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    .choice p {
+      color: rgba(255, 255, 255, .84);
+      font-weight: 700;
+    }
+
+    .choice small {
+      margin-top: auto;
+      padding-top: 22px;
+      font-size: 13px;
+      font-weight: 900;
+      color: rgba(255, 255, 255, .92);
+    }
+
+    .choice.c1 { background: var(--green); }
+    .choice.c2 { background: var(--plum); }
+    .choice.c3 { background: var(--coral); }
+
+    .seat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .seat-card {
+      display: flex;
+      flex-direction: column;
+      min-height: 278px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(23, 33, 31, .07);
+    }
+
+    .seat-card h3 {
+      margin-bottom: 8px;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    .seat-card p {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .seat-price {
+      display: grid;
+      gap: 7px;
+      margin-top: 16px;
+    }
+
+    .seat-price span {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: #f4f8f6;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 900;
+    }
+
+    .seat-note {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .memo {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .memo h3 {
+      margin-bottom: 8px;
+      font-size: 21px;
+    }
+
+    .memo p {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .link-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .link-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 48px;
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #f8fbf9;
+      color: var(--green);
+      font-weight: 900;
+    }
+
+    .link-list a::after {
+      content: "↗";
+      flex: 0 0 auto;
+      width: 28px;
+      height: 28px;
+      display: inline-grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--green);
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .footer {
+      padding: 28px 0 46px;
+      background: var(--green);
+      color: rgba(255, 255, 255, .82);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .footer a {
+      color: #fff;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 900px) {
+      .plan-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .route-band,
+      .lunch-layout,
+      .info-grid,
+      .race-grid,
+      .seat-grid,
+      .gourmet-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .photo-frame img {
+        aspect-ratio: 16 / 10;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        min-height: 68vh;
+      }
+
+      .hero-inner {
+        width: min(100% - 24px, 560px);
+        padding: 58px 0 62px;
+      }
+
+      .lead {
+        font-size: 16px;
+      }
+
+      h1 {
+        font-size: 42px;
+      }
+
+      .eyebrow {
+        padding: 8px 11px;
+        font-size: 16px;
+      }
+
+      h2 {
+        font-size: 28px;
+      }
+
+      .button {
+        flex: 1 1 100%;
+      }
+
+      .section {
+        padding: 42px 0;
+      }
+
+      .section-head {
+        display: block;
+      }
+
+      .section-note {
+        margin-top: 8px;
+      }
+
+      .plan-grid,
+      .choice-grid,
+      .gourmet-grid,
+      .seat-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .plan-card {
+        min-height: 0;
+      }
+
+      .race-card,
+      .race-card.dark {
+        min-height: 0;
+      }
+
+      .route-row {
+        grid-template-columns: 72px 1fr;
+      }
+
+      .lunch-card {
+        grid-template-columns: 1fr;
+      }
+
+      .lunch-card img {
+        aspect-ratio: 16 / 9;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow"><span></span> 2026.08.17 Mon / いとこ会</div>
+      <h1>品プリランチと大井競馬場</h1>
+      <p class="lead">月曜に集まれる人で、品川プリンスホテルでランチして、そのまま東京シティ競馬へ。ゆるく食べて、夕方からちょっとだけ勝負する日。</p>
+      <div class="hero-actions" aria-label="主要リンク">
+        <a class="button" href="#plan">当日の流れ</a>
+        <a class="button secondary" href="#gourmet">競馬場グルメ</a>
+        <a class="button secondary" href="#seats">指定席候補</a>
+        <a class="button secondary" href="#links">公式リンク</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section alt" id="lunch">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Lunch</p>
+            <h2>品プリランチの候補</h2>
+          </div>
+          <p class="section-note">人数が見えたら予約。子ども・親族の集まりなら、まずはブッフェか和食が使いやすい。</p>
+        </div>
+
+        <div class="lunch-layout">
+          <article class="lunch-main">
+            <img src="https://www.princehotels.co.jp/shinagawa/iamges/hapuna_top_mv.jpg" alt="LUXE DINING HAPUNAの店内イメージ">
+            <div class="lunch-main-body">
+              <h3>本命: LUXE DINING HAPUNA</h3>
+              <p>メインタワー1Fのブッフェ。グループ・ファミリー向きで、集合して最初に話す場所として一番わかりやすい。</p>
+              <div class="lunch-meta">
+                <span>ランチ 11:00-15:00</span>
+                <span>目安 ¥5,700〜</span>
+                <span>メインタワー 1F</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="lunch-cards">
+            <article class="lunch-card">
+              <img src="https://www.princehotels.co.jp/shinagawa/images/res_53_img2.jpg" alt="味街道 五十三次の店内イメージ">
+              <div>
+                <h3>味街道 五十三次</h3>
+                <p>38Fの和食。寿司、天婦羅、しゃぶしゃぶ、鉄板焼きなどから選べるので、好みが割れてもまとまりやすい。</p>
+                <strong>ランチ目安 ¥2,800〜 / メインタワー 38F</strong>
+              </div>
+            </article>
+            <article class="lunch-card">
+              <img src="https://www.princehotels.co.jp/image/res_table9tokyo_img.jpg" alt="DINING & BAR TABLE 9 TOKYOの店内イメージ">
+              <div>
+                <h3>TABLE 9 TOKYO</h3>
+                <p>39Fの景色が強いレストラン。ちょっと特別感を出したい時の候補。</p>
+                <strong>ランチ目安 ¥6,300〜 / メインタワー 39F</strong>
+              </div>
+            </article>
+            <article class="lunch-card">
+              <img src="https://www.princehotels.co.jp/shinagawa/images/res_pivot_top.jpg" alt="SHINAGAWA PIVOTの店内イメージ">
+              <div>
+                <h3>SHINAGAWA PIVOT</h3>
+                <p>窯焼きピザや野菜料理のオールデイダイニング。軽め・カジュアル寄りにするならここ。</p>
+                <strong>ランチ目安 ¥1,320〜 / イーストタワー B1・1F</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="plan">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Timeline</p>
+            <h2>昼集合、夕方レース</h2>
+          </div>
+          <p class="section-note">2026年8月17日は月曜日。平日なので、途中参加・途中離脱しやすい組み方にしておく。</p>
+        </div>
+
+        <div class="plan-grid">
+          <article class="plan-card">
+            <span class="time">12:00</span>
+            <h3>品川集合</h3>
+            <p>品川プリンスホテル周辺に集合。遅れる人はランチの席に直接合流でOK。</p>
+          </article>
+          <article class="plan-card">
+            <span class="time">12:15</span>
+            <h3>ホテルランチ</h3>
+            <p>ゆいおすすめ枠。人数が見えたらレストランを決めて予約する。</p>
+          </article>
+          <article class="plan-card">
+            <span class="time">14:30</span>
+            <h3>品川で余白</h3>
+            <p>水族館、カフェ、ボウリング、早め移動のどれか。暑い日でも屋内で逃げられる。</p>
+          </article>
+          <article class="plan-card">
+            <span class="time">16:00</span>
+            <h3>大井競馬場へ</h3>
+            <p>TCK公式で第7回開催の案内あり。開門・発走時刻は近くなったら最終版に更新。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="wrap route-band">
+        <div class="route-copy">
+          <p class="section-kicker">Route</p>
+          <h2>品川から大井は近い</h2>
+          <p>東京シティ競馬の案内では、品川駅高輪口から都営バスで競馬場方面へ行ける。モノレールなら「大井競馬場前」駅から徒歩2分。</p>
+          <div class="route-list">
+            <div class="route-row">
+              <strong>集合</strong>
+              <span>品川プリンスホテル / 東京都港区高輪4-10-30</span>
+            </div>
+            <div class="route-row">
+              <strong>移動</strong>
+              <span>品川駅高輪口 → 都営バス、または浜松町 → 東京モノレール</span>
+            </div>
+            <div class="route-row">
+              <strong>到着</strong>
+              <span>大井競馬場 / 東京シティ競馬</span>
+            </div>
+          </div>
+        </div>
+        <figure class="photo-frame" aria-label="大井競馬場のレース写真">
+          <img src="https://www.gotokyo.org/en/spot/348/images/main.webp" alt="大井競馬場のナイター競馬">
+          <figcaption class="photo-caption">大井競馬場はトゥインクルレースの夜感が本番。夕方入りでちょうどいい。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Race</p>
+            <h2>競馬場で見ると楽しいやつ</h2>
+          </div>
+          <p class="section-note">初めての人がいても、レースそのものより「見て選ぶ」工程を入れると盛り上がる。</p>
+        </div>
+
+        <div class="race-grid">
+          <article class="race-card dark">
+            <h3>ライトの下で走るダート</h3>
+            <p>大井はナイターの空気が強い。スタンド、砂ぼこり、ジョッキーの勝負服が見えると一気にイベント感が出る。</p>
+          </article>
+          <article class="race-card">
+            <h3>1レースだけちゃんと選ぶ</h3>
+            <p>全員で少額にして、見るポイントを揃える。知らない人も参加しやすい遊び方にする。</p>
+            <div class="race-steps">
+              <div class="race-step">
+                <strong>1</strong>
+                <span>パドックを見る<small>落ち着き、毛づや、歩き方を眺める。</small></span>
+              </div>
+              <div class="race-step">
+                <strong>2</strong>
+                <span>好きな馬を選ぶ<small>名前、色、雰囲気、直感でもOK。</small></span>
+              </div>
+              <div class="race-step">
+                <strong>3</strong>
+                <span>直線で応援する<small>当たるかより、最後の声出しが本体。</small></span>
+              </div>
+            </div>
+            <div class="ticket">
+              <div>
+                <strong>目安は1人500〜1,000円</strong>
+                <span>馬券は20歳以上だけ。遊び予算を先に決める。</span>
+              </div>
+              <b>¥</b>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="gourmet">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Food</p>
+            <h2>競馬場グルメもちゃんと楽しむ</h2>
+          </div>
+          <p class="section-note">品プリで昼を食べても、夕方の小腹・おつまみ・甘いもの枠は別腹。現地で散歩しながら選ぶ。</p>
+        </div>
+
+        <div class="gourmet-grid">
+          <article class="gourmet-card">
+            <span class="gourmet-tag">まず一皿</span>
+            <h3>競馬場っぽい軽食</h3>
+            <p>焼きそば、たこ焼き、煮込み、おでんあたりは場内で食べると妙にうまい。</p>
+            <strong>候補: 一番星 / 築地銀だこ / 煮込みとビールのお店253 / 常勝屋</strong>
+          </article>
+          <article class="gourmet-card">
+            <span class="gourmet-tag">がっつり</span>
+            <h3>麺・丼・和食</h3>
+            <p>ランチ後でも、長くいる人は夕方にもう一回食べられる。席を取るなら食事も動きやすい。</p>
+            <strong>候補: なんつッ亭 / かしわや / つるまる饂飩 / 築地食堂 源ちゃん</strong>
+          </article>
+          <article class="gourmet-card">
+            <span class="gourmet-tag">つまみ</span>
+            <h3>ビールと勝負服</h3>
+            <p>レース前に軽くつまんで、パドックを見て、直線で応援する流れがかなりイベント向き。</p>
+            <strong>候補: 串笑門 / Beerhoof / STAR LIGHT / 大井MEGA酒場</strong>
+          </article>
+          <article class="gourmet-card">
+            <span class="gourmet-tag">寄り道</span>
+            <h3>甘いもの・変化球</h3>
+            <p>子ども連れや甘いもの派がいるなら、クレープやカフェ系も入れておくと空気が柔らかい。</p>
+            <strong>候補: マリオンクレープ / マイスターカフェ / カバジョ デ カレーラ / 大金持ち蜂の家</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="seats">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Reserved Seat</p>
+            <h2>有料席も候補に入れる</h2>
+          </div>
+          <p class="section-note">暑さ・雨・人数を考えると、指定席を取るとかなり楽。価格は通常料金ベースなので、予約前に公式で確認。</p>
+        </div>
+
+        <div class="seat-grid">
+          <article class="seat-card">
+            <h3>G-FRONT</h3>
+            <p>ゴール前の迫力を見やすい本命候補。2Fは軽め、3Fは設備が整った観戦向き。</p>
+            <div class="seat-price">
+              <span>2F ヴィクトリーシート <b>1,000円</b></span>
+              <span>3F プライムシート <b>3,000円</b></span>
+              <span>3F ボックス 4名まで <b>12,000円</b></span>
+            </div>
+          </article>
+          <article class="seat-card">
+            <h3>L-WING</h3>
+            <p>ゴール前の熱戦を見ながら、席で落ち着ける。4Fは人数が多い時の部屋・ボックス候補。</p>
+            <div class="seat-price">
+              <span>3F ウイングシート <b>2,000円</b></span>
+              <span>4F ボックス 4名まで <b>6,000円</b></span>
+              <span>4F ルーム 7名まで <b>14,000円</b></span>
+            </div>
+          </article>
+          <article class="seat-card">
+            <h3>ダイアモンドターン</h3>
+            <p>ブッフェ料理を食べながら観戦するレストラン型。親族イベントとしては一番“ちゃんと感”が出る。</p>
+            <div class="seat-price">
+              <span>タイプ <b>観戦型レストラン</b></span>
+              <span>食事 <b>ブッフェ</b></span>
+              <span>料金 <b>公式確認</b></span>
+            </div>
+          </article>
+        </div>
+        <p class="seat-note">指定席エリアは飲食物の持ち込み制限あり。G-FRONT / L-WING はプレミアム料金日もあるので、予約前にTCK公式とTCK TICKETを見る。</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="links">
+      <div class="wrap">
+        <div class="memo">
+          <p class="section-kicker">Links</p>
+          <h2>公式リンク</h2>
+          <p>予約・開催・アクセス・指定席は公式を最終確認。</p>
+          <div class="link-list">
+            <a href="https://www.princehotels.co.jp/shinagawa/restaurant/" target="_blank" rel="noopener">品川プリンスホテル レストラン</a>
+            <a href="https://www.princehotels.co.jp/shinagawa/access/" target="_blank" rel="noopener">品川プリンスホテル アクセス</a>
+            <a href="https://www.tokyocitykeiba.com/race/calendar/" target="_blank" rel="noopener">TCK 開催カレンダー</a>
+            <a href="https://www.tokyocitykeiba.com/access/" target="_blank" rel="noopener">TCK アクセス</a>
+            <a href="https://www.tokyocitykeiba.com/guide/gourmet/" target="_blank" rel="noopener">TCK グルメ＆フーズ</a>
+            <a href="https://www.tokyocitykeiba.com/reservedseat/" target="_blank" rel="noopener">TCK 指定席ガイド</a>
+            <a href="https://www.tokyocitykeiba.com/reservedseat/price_list/" target="_blank" rel="noopener">TCK 指定席の料金一覧</a>
+            <a href="https://tck-ticket.com/" target="_blank" rel="noopener">TCK TICKET 空席確認</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      画像・開催情報の確認先: <a href="https://www.princehotels.co.jp/shinagawa/" target="_blank" rel="noopener">品川プリンスホテル公式</a> / <a href="https://www.tokyocitykeiba.com/" target="_blank" rel="noopener">東京シティ競馬公式</a>
+    </div>
+  </footer>
+</body>
+</html>
